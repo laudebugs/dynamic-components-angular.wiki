@@ -83,8 +83,9 @@ mat-card-content{
     display: grid;
     grid-template-columns: 1fr 3fr;
     position: relative;
+    gap: 1em;
     div.poster{
-        height: 256px;
+        min-height: 256px;
         position: relative;
         img{
             object-fit: contain;
