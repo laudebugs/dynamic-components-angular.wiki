@@ -1,4 +1,5 @@
-```tsimport { InjectionToken } from "@angular/core";
+```ts
+import { InjectionToken } from "@angular/core";
 
 export interface IMovie {
     id: number;
