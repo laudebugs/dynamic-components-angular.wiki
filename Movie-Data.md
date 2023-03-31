@@ -1,5 +1,4 @@
-```ts
-import { InjectionToken } from "@angular/core";
+```tsimport { InjectionToken } from "@angular/core";
 
 export interface IMovie {
     id: number;
@@ -68,7 +67,7 @@ export const MOVIES: IMovie[] = [
     {
         id: 3,
         title: 'Cloud Atlas',
-        poster: 'https://i.imgur.com/O1WYX2L.jpg',
+        poster: 'https://m.media-amazon.com/images/M/MV5BMTczMTgxMjc4NF5BMl5BanBnXkFtZTcwNjM5MTA2OA@@._V1_FMjpg_UX1000_.jpg',
         synopsis: "The film consists of six interrelated and interwoven stories spanning different time periods. Cloud Atlas explores how the actions and consequences of individual lives impact one another throughout the past, the present and the future.",
         genres: [
             'Drama', 'Mystery', 'Sci-Fi'
@@ -92,7 +91,7 @@ export const MOVIES: IMovie[] = [
     {
         id: 4,
         title: 'Interstellar',
-        poster: 'https://i.imgur.com/BXsOszg.jpg',
+        poster: 'https://image.tmdb.org/t/p/original/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg',
         synopsis: "Interstellar chronicles the adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.",
         genres: [
             'Adventure', 'Drama', 'Sci-Fi'
@@ -116,7 +115,7 @@ export const MOVIES: IMovie[] = [
     {
         id: 5,
         title: 'The Martian',
-        poster: 'https://i.imgur.com/QK6Lzuh.jpg',
+        poster: 'https://lumiere-a.akamaihd.net/v1/images/image_a119dd78.jpeg',
         synopsis: "The Martian, a 2011 novel by Andy Weir, served as the screenplay adapted by Drew Goddard. The film depicts an astronaut's (Matt Damon) lone struggle to survive on Mars after being left behind, and efforts to rescue him and bring him home to Earth.",
         genres: [
             'Adventure', 'Drama', 'Sci-Fi'
@@ -140,7 +139,7 @@ export const MOVIES: IMovie[] = [
     {
         id: 6,
         title: 'The Imitation Game',
-        poster: 'https://i.imgur.com/2mtEzoO.jpg',
+        poster: 'https://m.media-amazon.com/images/M/MV5BNjI3NjY1Mjg3MV5BMl5BanBnXkFtZTgwMzk5MDQ3MjE@._V1_FMjpg_UX1000_.jpg',
         synopsis: "The Imitation Game is a 2014 American historical drama film directed by Morten Tyldum and written by Graham Moore, based on the biography Alan Turing: The Enigma by Andrew Hodges.",
         genres: [
             'Biography', 'Drama', 'Thriller'
