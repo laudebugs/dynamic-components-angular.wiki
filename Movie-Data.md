@@ -43,27 +43,27 @@ export const MOVIES: IMovie[] = [
     },
     {
         id: 2,
-        title: 'The Godfather',
-        poster: 'https://i.imgur.com/Uzvny9I.jpg',
-        synopsis: "The story, spanning 1945 to 1955, chronicles the family under the patriarch Vito Corleone (Brando), focusing on the transformation of one of his sons, Michael Corleone (Pacino), from reluctant family outsider to ruthless mafia boss.",
+        title: 'The Imitation Game',
+        poster: 'https://m.media-amazon.com/images/M/MV5BNjI3NjY1Mjg3MV5BMl5BanBnXkFtZTgwMzk5MDQ3MjE@._V1_FMjpg_UX1000_.jpg',
+        synopsis: "The Imitation Game is a 2014 American historical drama film directed by Morten Tyldum and written by Graham Moore, based on the biography Alan Turing: The Enigma by Andrew Hodges.",
         genres: [
-            'Crime', 'Drama'
+            'Biography', 'Drama', 'Thriller'
         ],
-        year: 1972,
-        director: 'Francis Ford Coppola',
+        year: 2014,
+        director: 'Morten Tyldum',
         actors: [
-            'Marlon Brando',
-            'Al Pacino',
-            'James Caan',
-            'Richard S. Castellano',
-            'Robert Duvall',
-            'Sterling Hayden'
+            'Benedict Cumberbatch',
+            'Keira Knightley',
+            'Matthew Goode',
+            'Rory Kinnear',
+            'Allen Leech',
+            'Matthew Beard'
         ],
         hours: [
+            'Monday 19:30, 22:30',
             'Wednesday 19:30, 22:30',
-            'Thursday 19:30, 22:30',
             'Friday 19:30, 22:30',
-        ]
+        ],
     },
     {
         id: 3,

@@ -1,1 +1,1 @@
-Welcome to the angular-md-starter wiki!
+# #Dynamic Components in Angular Wiki
