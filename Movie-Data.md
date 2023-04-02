@@ -20,7 +20,7 @@ export const MOVIES: IMovie[] = [
     {
         id: 1,
         title: 'The Shawshank Redemption',
-        poster: 'https://i.imgur.com/SuW2ZlC.jpg',
+        poster: 'https://m.media-amazon.com/images/M/MV5BNDE3ODcxYzMtY2YzZC00NmNlLWJiNDMtZDViZWM2MzIxZDYwXkEyXkFqcGdeQXVyNjAwNDUxODI@._V1_.jpg',
         synopsis: "The Shawshank Redemption is a 1994 American drama film written and directed by Frank Darabont, based on the 1982 Stephen King novella Rita Hayworth and Shawshank Redemption.",
         genres: [
             'Crime', 'Drama'
